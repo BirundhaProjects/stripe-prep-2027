@@ -1,0 +1,5 @@
+{
+  "github.copilot.enable": { "*": false },
+  "editor.inlineSuggest.enabled": false,
+  "python.defaultInterpreterPath": "stripe-prep-2027/backend/.venv/bin/python"
+}
